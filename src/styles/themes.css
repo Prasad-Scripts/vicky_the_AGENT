@@ -1,0 +1,180 @@
+@property --background {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #030509;
+}
+
+@property --background-center {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: rgb(12 27 47 / 25%);
+}
+
+@property --ambient-glow {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: rgb(0 101 255 / 21%);
+}
+
+@property --ambient-secondary {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #07346d;
+}
+
+@property --accent {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #1677ff;
+}
+
+@property --accent-secondary {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #00bfff;
+}
+
+@property --accent-dark {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #0750bf;
+}
+
+@property --accent-glow {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: rgb(22 119 255 / 59%);
+}
+
+@property --title-glow {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: rgb(22 119 255 / 15%);
+}
+
+@property --focus-glow {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: rgb(22 119 255 / 12%);
+}
+
+@property --text-primary {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #f4f7fc;
+}
+
+@property --text-secondary {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #c1c9d5;
+}
+
+@property --text-muted {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #788493;
+}
+
+@property --border-subtle {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: rgb(150 177 212 / 17%);
+}
+
+@property --border-strong {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: rgb(22 119 255 / 55%);
+}
+
+@property --composer-border {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: rgb(146 170 200 / 22%);
+}
+
+@property --composer-bg {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: rgb(9 13 20 / 78%);
+}
+
+@property --message-user-bg {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: rgb(15 36 66 / 45%);
+}
+
+@property --send-muted {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #283340;
+}
+
+:root,
+:root[data-theme='blue'] {
+  transition:
+    --background 2.5s ease,
+    --background-center 2.5s ease,
+    --ambient-glow 2.5s ease,
+    --ambient-secondary 2.5s ease,
+    --accent 2.5s ease,
+    --accent-secondary 2.5s ease,
+    --accent-dark 2.5s ease,
+    --accent-glow 2.5s ease,
+    --title-glow 2.5s ease,
+    --focus-glow 2.5s ease,
+    --text-primary 2.5s ease,
+    --text-secondary 2.5s ease,
+    --text-muted 2.5s ease,
+    --border-subtle 2.5s ease,
+    --border-strong 2.5s ease,
+    --composer-border 2.5s ease,
+    --composer-bg 2.5s ease,
+    --message-user-bg 2.5s ease,
+    --send-muted 2.5s ease;
+  color-scheme: dark;
+  --background: #030509;
+  --background-center: rgb(12 27 47 / 25%);
+  --ambient-glow: rgb(0 101 255 / 21%);
+  --ambient-secondary: #07346d;
+  --accent: #1677ff;
+  --accent-secondary: #00bfff;
+  --accent-dark: #0750bf;
+  --accent-glow: rgb(22 119 255 / 59%);
+  --title-glow: rgb(22 119 255 / 15%);
+  --focus-glow: rgb(22 119 255 / 12%);
+  --text-primary: #f4f7fc;
+  --text-secondary: #c1c9d5;
+  --text-muted: #788493;
+  --border-subtle: rgb(150 177 212 / 17%);
+  --border-strong: rgb(22 119 255 / 55%);
+  --composer-border: rgb(146 170 200 / 22%);
+  --composer-bg: rgb(9 13 20 / 78%);
+  --message-user-bg: rgb(15 36 66 / 45%);
+  --send-muted: #283340;
+}
+
+:root[data-theme='red'] {
+  color-scheme: dark;
+  --background: #050303;
+  --background-center: rgb(53 8 10 / 25%);
+  --ambient-glow: rgb(255 24 31 / 18%);
+  --ambient-secondary: #76070b;
+  --accent: #ff2020;
+  --accent-secondary: #ff5555;
+  --accent-dark: #8b0000;
+  --accent-glow: rgb(255 32 32 / 55%);
+  --title-glow: rgb(255 32 32 / 13%);
+  --focus-glow: rgb(255 32 32 / 11%);
+  --text-primary: #f7f3f3;
+  --text-secondary: #cec1c1;
+  --text-muted: #8f7e7e;
+  --border-subtle: rgb(207 139 139 / 17%);
+  --border-strong: rgb(255 32 32 / 51%);
+  --composer-border: rgb(188 130 130 / 22%);
+  --composer-bg: rgb(17 8 9 / 80%);
+  --message-user-bg: rgb(61 14 16 / 42%);
+  --send-muted: #392729;
+}
