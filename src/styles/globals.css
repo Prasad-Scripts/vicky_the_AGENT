@@ -589,12 +589,14 @@ input:focus-visible {
 }
 
 .creator-title__credit {
+  width: min(90vw, 560px);
   margin: 69px 0 0;
   padding-left: 0.25em;
   color: #d3d9e3;
   font-family: 'DM Mono', monospace;
   font-size: clamp(8px, 1.1vw, 10px);
   letter-spacing: 0.25em;
+  line-height: 1.8;
 }
 
 @media (max-width: 600px) {

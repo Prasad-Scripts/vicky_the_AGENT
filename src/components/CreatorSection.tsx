@@ -61,7 +61,7 @@ export default function CreatorSection({ onBack }: CreatorSectionProps) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 2, delay: 4.8, ease: 'easeOut' }}
         >
-          BUILT BY HARI
+          <strong>A- ADVANCED AGENT WITH AUTONOMOUS INTELLIGENCE</strong>
         </motion.p>
       </motion.div>
     </motion.section>
